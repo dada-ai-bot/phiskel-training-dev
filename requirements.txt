@@ -15,3 +15,9 @@ psutil>=6.0.0
 
 # Training utilities
 wandb>=0.17.0
+
+# Model and data processing
+pillow>=10.0.0
+sentencepiece>=0.1.99
+protobuf>=4.0.0
+aiohttp>=3.10.0
