@@ -1,0 +1,17 @@
+# Forge Training Requirements
+# For QLoRA training using Unsloth
+# Note: Unsloth, PyTorch, transformers, and boto3 are installed separately in Dockerfile
+
+# AWS IoT Communication
+awsiotsdk>=1.21.0
+awscrt>=0.22.0
+
+# Utilities
+requests>=2.32.0
+python-dotenv>=1.0.0
+PyYAML>=6.0.0
+tqdm>=4.66.0
+psutil>=6.0.0
+
+# Training utilities
+wandb>=0.17.0
